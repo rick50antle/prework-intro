@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accounting Prework — CMU METALS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #f5f1e8;
+        }
+        .card-link {
+            transition: box-shadow 0.2s ease, transform 0.2s ease;
+        }
+        .card-link:hover {
+            box-shadow: 0 4px 14px rgba(0, 53, 107, 0.12);
+            transform: translateY(-1px);
+        }
+        .card-link:focus-visible {
+            outline: 2px solid #00356b;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <div class="max-w-3xl mx-auto p-4">
+
+        <!-- Header (matches tutorial chrome) -->
+        <div class="rounded-lg p-4 mb-6" style="background-color: #00356b;">
+            <div class="flex items-center gap-2">
+                <span class="text-white" aria-hidden="true">📖</span>
+                <h1 class="text-lg font-bold text-white">CMU METALS Accounting Prework</h1>
+            </div>
+            <p class="text-sm mt-1" style="color: #d4c4a8;">
+                The $25 decision, in three parts.
+            </p>
+        </div>
+
+        <!-- Hero framing (NarrativeBlock-style) -->
+        <div class="p-4 rounded-lg border-l-4 mb-6" style="background-color: #ffffff; border-color: #c9a227;">
+            <p class="mb-2" style="color: #5c4d3d;">
+                You have <strong>$25</strong>. You can invest it in one of three for-profit
+                businesses, or donate it to one of three nonprofits. <strong>Part 1</strong>
+                walks through the for-profit side of the decision; <strong>Part 2</strong>
+                walks through the nonprofit side.
+            </p>
+            <p style="color: #5c4d3d;">
+                A closing <strong>Reflections</strong> page steps back and draws the threads
+                together.
+            </p>
+        </div>
+
+        <!-- Part 1 and Part 2 cards, side by side -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+
+            <a href="metals-prework-intro-invest-or-donate.html"
+               class="card-link rounded-lg border-2 p-5 bg-white flex flex-col"
+               style="border-color: #d4c4a8; text-decoration: none;">
+                <p class="text-xs font-semibold uppercase tracking-wide mb-1" style="color: #8b7355;">
+                    Part 1 · ~20 min
+                </p>
+                <h2 class="text-lg font-bold mb-2" style="color: #00356b;">
+                    Three Businesses, One Decision
+                </h2>
+                <p class="text-sm mb-4 flex-grow" style="color: #5c4d3d;">
+                    The for-profit side of the $25. Three businesses, side by side. See how the
+                    pieces of a for-profit's financial statements fit together — and what the
+                    records do and don't admit.
+                </p>
+                <span class="font-bold text-sm" style="color: #00356b;">
+                    Begin Part 1 <span aria-hidden="true">→</span>
+                </span>
+            </a>
+
+            <a href="metals-prework-part2-one-donation-three-nonprofits.html"
+               class="card-link rounded-lg border-2 p-5 bg-white flex flex-col"
+               style="border-color: #d4c4a8; text-decoration: none;">
+                <p class="text-xs font-semibold uppercase tracking-wide mb-1" style="color: #8b7355;">
+                    Part 2 · ~20 min
+                </p>
+                <h2 class="text-lg font-bold mb-2" style="color: #00356b;">
+                    One Donation, Three Nonprofits
+                </h2>
+                <p class="text-sm mb-4 flex-grow" style="color: #5c4d3d;">
+                    The nonprofit side of the $25. Some pieces of the for-profit picture carry
+                    over easily; others have to be adapted to fit a different kind of
+                    organization.
+                </p>
+                <span class="font-bold text-sm" style="color: #00356b;">
+                    Begin Part 2 <span aria-hidden="true">→</span>
+                </span>
+            </a>
+
+        </div>
+
+        <!-- Reflections card, full width below -->
+        <a href="metals-prework-reflections.html"
+           class="card-link rounded-lg border-2 p-5 bg-white flex flex-col mb-6"
+           style="border-color: #d4c4a8; text-decoration: none;">
+            <p class="text-xs font-semibold uppercase tracking-wide mb-1" style="color: #8b7355;">
+                Reflections · After Parts 1 and 2 · ~15–20 min
+            </p>
+            <h2 class="text-lg font-bold mb-2" style="color: #00356b;">
+                Reflections
+            </h2>
+            <p class="text-sm mb-4" style="color: #5c4d3d;">
+                Step back from the specifics. Seven short prompts on the structure the records
+                use, how flexibly that structure bends to different kinds of organizations, and
+                what stays outside it.
+            </p>
+            <span class="font-bold text-sm" style="color: #00356b;">
+                Begin Reflections <span aria-hidden="true">→</span>
+            </span>
+        </a>
+
+    </div>
+</body>
+</html>

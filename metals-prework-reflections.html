@@ -303,7 +303,7 @@
         const [p6Submitted, setP6Submitted] = useState(false);
         const [p6HintOpen, setP6HintOpen] = useState(false);
 
-        // Prompt 7 — the $25 decision
+        // Prompt 7 — the $25k decision
         const [p7, setP7] = useState('');
         const [p7Submitted, setP7Submitted] = useState(false);
         const [p7HintOpen, setP7HintOpen] = useState(false);
@@ -360,6 +360,14 @@
                         </p>
                     </div>
                     <div className="flex items-center gap-2">
+                        <a
+                            href="../../Module-1-Redesign/index-mockup.html"
+                            aria-label="Return to Main"
+                            title="Return to Main"
+                            className="p-2 rounded-lg hover:bg-white/10 no-underline inline-flex items-center justify-center"
+                        >
+                            <span className="text-white" aria-hidden="true">🏠</span>
+                        </a>
                         <button
                             onClick={handleRestart}
                             aria-label="Restart reflections"
@@ -780,16 +788,16 @@
             </div>
         );
 
-        // -------- Phase 8: the $25 decision (Prompt 7) --------
+        // -------- Phase 8: the $25k decision (Prompt 7) --------
         const renderDecision = () => (
             <div>
                 <h2 className="text-lg font-bold mb-3" style={{ color: colors.primary }}>
-                    7 of 7 — Back to the $25
+                    7 of 7 — Back to the $25k
                 </h2>
 
                 <SetupBlock>
                     <p className="mb-3">
-                        Parts 1 and 2 each opened with $25 in your hand and a set of candidates —
+                        Parts 1 and 2 each opened with $25k in your hand and a set of candidates —
                         three businesses to invest in, three nonprofits to support. The prompts
                         so far have named what the records contain and what they leave out.
                         Neither of those is the decision itself. Whether to invest, whether to
@@ -813,7 +821,7 @@
                 <PromptBlock>
                     <p className="font-bold mb-2" style={{ color: colors.primary }}>Prompt 7</p>
                     <p>
-                        Suppose you actually had the $25. Would you invest it in one of the
+                        Suppose you actually had the $25k. Would you invest it in one of the
                         businesses from Part 1, contribute it to one of the nonprofits from
                         Part 2, or split it between the two? Pick a specific candidate (or
                         candidates). Then say how the financial information you saw in the
@@ -1042,23 +1050,26 @@
                 >
                     <h3 className="font-bold mb-2" style={{ color: colors.primary }}>Coming next</h3>
                     <p className="text-sm" style={{ color: colors.earthDark }}>
-                        This is the first of several modules in the prework. The later modules
-                        build on these two threads — structure and incompleteness — with more
-                        detail on how the balance sheet is actually put together, how the
-                        companion statements do their decomposition work, and where the
-                        convention's boundaries sit on the cases that matter most.
+                        You've now seen the system applied to three for-profits and three nonprofits —
+                        same identity, two different residual labels, the same evidence test in both
+                        settings. Module 3 takes the final step: real organizations' real audited
+                        statements. CVS Health (a for-profit under US GAAP) and Yale University (a
+                        nonprofit under FASB's nonprofit standards). Same skeleton, two customizations.
                     </p>
                     <p className="font-bold mt-2 text-sm" style={{ color: colors.primary }}>
-                        Next: Module 2
+                        Next: Module 3 — Real Statements
+                    </p>
+                    <p className="text-xs italic mt-1" style={{ color: colors.earth }}>
+                        Module 3 is in development. For now, return to the main page.
                     </p>
                 </div>
 
                 <button
-                    onClick={() => { playContinueClick(); /* Module 2 link TBD */ }}
+                    onClick={() => { playContinueClick(); window.location.href = '../../Module-1-Redesign/index-mockup.html'; }}
                     className="w-full py-3 rounded-lg font-bold text-white flex items-center justify-center gap-2 mb-3"
                     style={{ backgroundColor: colors.primary }}
                 >
-                    Continue to Module 2 <span aria-hidden="true">→</span>
+                    Return to Main <span aria-hidden="true">→</span>
                 </button>
                 <button
                     onClick={handleRestart}

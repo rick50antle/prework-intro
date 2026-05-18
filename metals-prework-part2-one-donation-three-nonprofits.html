@@ -30,7 +30,7 @@
     <script type="text/babel">
     /**
      * One Donation, Three Nonprofits
-     * CMU METALS Accounting Prework — Part 2 (Nonprofit side of the $25 decision)
+     * CMU METALS Accounting Prework — Part 2 (Nonprofit side of the $25k decision)
      *
      * @version 1.0
      * @date 2026-04-18
@@ -568,6 +568,14 @@
                         </p>
                     </div>
                     <div className="flex items-center gap-2">
+                        <a
+                            href="../../Module-1-Redesign/index-mockup.html"
+                            aria-label="Return to Main"
+                            title="Return to Main"
+                            className="p-2 rounded-lg hover:bg-white/10 no-underline inline-flex items-center justify-center"
+                        >
+                            <span className="text-white" aria-hidden="true">🏠</span>
+                        </a>
                         <button
                             onClick={() => setShowGlossary(true)}
                             aria-label="Open glossary"
@@ -658,7 +666,7 @@
             <div>
                 <NarrativeBlock>
                     <p className="mb-2">
-                        You still have <strong>$25</strong>. You have decided that, if you give
+                        You still have <strong>$25k</strong>. You have decided that, if you give
                         to a nonprofit, it will be to a nonprofit that helps youth and have
                         identified three candidates.
                     </p>
@@ -777,7 +785,7 @@
                         submitted={totalsSubmitted}
                         setSubmitted={setTotalsSubmitted}
                         onAdvance={() => goTo('asset-breakdown')}
-                        prompt={'If you decide to donate, your $25 has to go to one of these three. Based on what you see now, which do you pick?'}
+                        prompt={'If you decide to donate, your $25k has to go to one of these three. Based on what you see now, which do you pick?'}
                     />
                 </div>
             );
@@ -862,7 +870,7 @@
                         submitted={assetsSubmitted}
                         setSubmitted={setAssetsSubmitted}
                         onAdvance={() => goTo('net-assets-breakdown')}
-                        prompt={'With the asset composition now visible, which nonprofit would you donate the $25 to?'}
+                        prompt={'With the asset composition now visible, which nonprofit would you donate the $25k to?'}
                     />
                 </div>
             );
@@ -948,7 +956,7 @@
                         submitted={netAssetsSubmitted}
                         setSubmitted={setNetAssetsSubmitted}
                         onAdvance={() => goTo('statement-of-activities')}
-                        prompt={'With the Net Assets breakdown now visible, which nonprofit would you donate the $25 to?'}
+                        prompt={'With the Net Assets breakdown now visible, which nonprofit would you donate the $25k to?'}
                     />
                 </div>
             );
@@ -1488,7 +1496,7 @@
                 </div>
 
                 <button
-                    onClick={() => { playContinueClick(); /* Next tutorial link TBD */ }}
+                    onClick={() => { playContinueClick(); window.location.href = 'metals-prework-reflections.html'; }}
                     className="w-full py-3 rounded-lg font-bold text-white flex items-center justify-center gap-2 mb-3"
                     style={{ backgroundColor: colors.primary }}
                 >

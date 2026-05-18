@@ -534,6 +534,14 @@
                         </p>
                     </div>
                     <div className="flex items-center gap-2">
+                        <a
+                            href="../../Module-1-Redesign/index-mockup.html"
+                            aria-label="Return to Main"
+                            title="Return to Main"
+                            className="p-2 rounded-lg hover:bg-white/10 no-underline inline-flex items-center justify-center"
+                        >
+                            <span className="text-white" aria-hidden="true">🏠</span>
+                        </a>
                         <button
                             onClick={() => setShowGlossary(true)}
                             aria-label="Open glossary"
@@ -625,7 +633,13 @@
             <div>
                 <NarrativeBlock>
                     <p className="mb-2">
-                        You have <strong>$25</strong>. You can invest it in one of three for-profit
+                        In Module 1 you built the recordkeeping system from the inside out — identify
+                        the entity, list its Assets and Liabilities, and the residual falls out as Equities
+                        (or Net Assets, for an organization no one owns). A − L = E by construction.
+                        Time to apply it.
+                    </p>
+                    <p className="mb-2">
+                        You have <strong>$25k</strong>. You can invest it in one of three for-profit
                         businesses, or donate it to a nonprofit. This first part of the exercise
                         looks at the three for-profits. The donation option comes up in the next part.
                     </p>
@@ -732,7 +746,7 @@
                         submitted={totalsSubmitted}
                         setSubmitted={setTotalsSubmitted}
                         onAdvance={() => goTo('asset-breakdown')}
-                        prompt={'If you decide to invest, your $25 has to go into one of these three. Based on what you see now, which do you pick?'}
+                        prompt={'If you decide to invest, your $25k has to go into one of these three. Based on what you see now, which do you pick?'}
                     />
                 </div>
             );
@@ -1347,7 +1361,7 @@
                     <p className="text-sm" style={{ color: colors.earthDark }}>
                         The same structural pieces appear for a nonprofit — an identity, a residual
                         with subparts, explanatory statements. But the names differ, the rules
-                        differ, and a new dimension appears: donor intent. Your $25 could still go
+                        differ, and a new dimension appears: donor intent. Your $25k could still go
                         there instead.
                     </p>
                     <p className="font-bold mt-2 text-sm" style={{ color: colors.primary }}>
